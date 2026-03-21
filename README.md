@@ -22,7 +22,9 @@ This portfolio documents my learning process and the projects I've completed usi
 Python | Pandas | Matplotlib | Streamlit | Jupyter
 
 ## Contact
-💼 LinkedIn: Karina Castillo
+📧 karina.casbe@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/karina-castillo-becerra
+📍 Querétaro, México
 
 ____________________________________________________________________________________________
 
@@ -47,4 +49,6 @@ Este portafolio documenta mi proceso de aprendizaje y los proyectos que he compl
 Python | Pandas | Matplotlib | Streamlit | Jupyter
 
 ## Contacto
-💼 LinkedIn: Karina Castillo
+📧 karina.casbe@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/karina-castillo-becerra
+📍 Querétaro, México
